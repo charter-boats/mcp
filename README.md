@@ -3,7 +3,7 @@
 Connect Claude, ChatGPT, Cursor or any MCP client to 14,000+ charter boats worldwide. Search boats by destination, dates, capacity and budget, explore marinas, anchorages, points of interest, sailing routes and curated itineraries, and get the full details of any boat, with live prices and booking links.
 
 **Endpoint:** `https://charter.boats/mcp`
-**Transport:** Streamable HTTP (JSON-RPC 2.0). No authentication.
+**Transport:** Streamable HTTP (JSON-RPC 2.0). The search tools need no authentication; the operator tools need a charter.boats sign-in or API key.
 **Install page:** open [charter.boats/mcp](https://charter.boats/mcp) in a browser.
 **Full documentation:** [docs.charter.boats/api/ai/mcp-server](https://docs.charter.boats/api/ai/mcp-server)
 
@@ -39,7 +39,7 @@ Transport `Streamable HTTP`, URL `https://charter.boats/mcp`.
 
 ## Tools
 
-All eleven tools are read-only.
+Fifteen search tools, all read-only, open to anyone:
 
 | Tool | What it does |
 |------|--------------|
@@ -48,12 +48,18 @@ All eleven tools are read-only.
 | `search_pois` | Restaurants, fuel, groceries, shops and attractions near a destination. |
 | `search_routes` | Sailing passages between destinations, with distance and difficulty. |
 | `search_trips` | Multi-day curated itineraries. |
+| `search_flights` | Direct flights observed landing at the airports that serve a place, by origin airport. |
+| `search_skippers` | Professional skippers by region, boat type, free dates, language and licences. |
 | `search_content` | Articles, guides and FAQs on booking, costs, licences, deposits, check-in. |
 | `get_boat_details` | Full specs, 365-day availability and prices, fees, discounts, cancellation policy, check-in and check-out times. |
 | `get_boat_standouts` | What is better or worse about one boat than similar boats for a week. |
+| `compare_boat` | One boat against up to 10 similar boats in the same country, with the weekly price for the next 52 weeks. |
 | `get_poi_details` | Description, opening hours, address, contact, nearby marinas, offers. |
-| `get_location_details` | Description, amenities, contact, boat count, cheapest day rate, and how busy the place is month by month from tracked vessel traffic. |
+| `get_location_details` | Description, amenities, contact, boat count, cheapest day rate, airports to fly into, and how busy the place is month by month from tracked vessel traffic. |
 | `get_trip_details` | Day-by-day stops, distances, activities, highlights. |
+| `get_skipper_details` | One skipper's profile: experience, licences, languages, boats, regions, and whether they are free on given dates. |
+
+Operators who sign in with charter.boats, or send their API key (`x-api-key` or `Authorization: Bearer`), also get 34 tools to manage their own boats, company, prices, fees, discounts, cancellation policy, calendars and availability blocks, and to read their bookings, earnings and opportunities.
 
 Three prompt presets are registered for clients that show them: `plan-sailing-trip`, `find-charter-boat`, `explore-destination`.
 
