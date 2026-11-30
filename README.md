@@ -1,4 +1,4 @@
-# Charter Boats MCP server
+# charter.boats MCP server
 
 Connect Claude, ChatGPT, Cursor or any MCP client to 14,000+ charter boats worldwide. Search boats by destination, dates, capacity and budget, explore marinas, anchorages, points of interest, sailing routes and curated itineraries, and get the full details of any boat, with live prices and booking links.
 
@@ -7,12 +7,12 @@ Connect Claude, ChatGPT, Cursor or any MCP client to 14,000+ charter boats world
 **Install page:** open [charter.boats/mcp](https://charter.boats/mcp) in a browser.
 **Full documentation:** [docs.charter.boats/api/ai/mcp-server](https://docs.charter.boats/api/ai/mcp-server)
 
-The server is hosted by Charter Boats. This repository holds its listing metadata (`server.json`) and logo; the server code is not published here.
+The server is hosted by charter.boats. This repository holds its listing metadata (`server.json`) and logo; the server code is not published here.
 
 ## Connect
 
 **Claude.ai / Claude Desktop** (Pro, Max, Team or Enterprise)
-Settings → Connectors → Add custom connector. Name `Charter Boats`, URL `https://charter.boats/mcp`, leave the OAuth fields blank.
+Settings → Connectors → Add custom connector. Name `charter.boats`, URL `https://charter.boats/mcp`, leave the OAuth fields blank.
 
 **Claude Code**
 ```
@@ -20,7 +20,7 @@ claude mcp add --transport http charter-boats https://charter.boats/mcp
 ```
 
 **ChatGPT**
-Settings → Apps → Create app → MCP Server. Name `Charter Boats`, URL `https://charter.boats/mcp`, authentication `No authentication`. Enable it in a chat with **+** → Charter Boats.
+Settings → Apps → Create app → MCP Server. Name `charter.boats`, URL `https://charter.boats/mcp`, authentication `No authentication`. Enable it in a chat with **+** → charter.boats.
 
 **Cursor** — add to `~/.cursor/mcp.json`:
 ```json

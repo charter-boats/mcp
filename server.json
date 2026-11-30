@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "boats.charter/charter-boats",
-  "title": "Charter Boats",
+  "title": "charter.boats",
   "description": "Search 14,000+ charter boats with live prices, plus marinas, anchorages, routes and itineraries.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://charter.boats/mcp",
   "repository": {
-    "url": "https://github.com/dkremsa/charter-boats-mcp",
+    "url": "https://github.com/charter-boats/mcp",
     "source": "github"
   },
   "remotes": [
